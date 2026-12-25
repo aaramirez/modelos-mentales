@@ -4,7 +4,7 @@ Las grandes ideas de muchas disciplinas que ayudan a pensar y decidir mejor, seg
 
 **Ver en línea:** https://aaramirez.github.io/modelos-mentales/
 
-Este repositorio solo tiene el sitio generado. El curso está en preparación: la tabla de contenido ya está publicada para revisión.
+Este repositorio solo tiene el sitio generado. El curso está en preparación: la tabla de contenido ya está publicada.
 
 | # | Capítulo |
 |---|---|

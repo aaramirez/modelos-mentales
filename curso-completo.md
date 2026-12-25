@@ -8,7 +8,7 @@ Autor: Alexander A. Ramírez M.. Licencia: CC BY-SA 4.0 (https://creativecommons
 
 # Tabla de contenido
 
-*Los 19 capítulos con sus secciones y sus laboratorios. Está en revisión: todavía puede cambiar.*
+*Los 19 capítulos con sus secciones y sus laboratorios.*
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/modelos-mentales/temario.html.
 
