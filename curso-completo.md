@@ -445,7 +445,7 @@ Decisiones públicas de Berkshire Hathaway leídas con los modelos del curso, in
 - Coca-Cola contada desde cero: el ejercicio mental de Munger de 1996
 - Dexter Shoe, 1993: el foso que no existía y el costo de pagar con acciones
 - Los errores que no se ven: las oportunidades que dejaron pasar
-- Esperar casi siempre y actuar fuerte pocas veces
+- Una tarjeta con veinte perforaciones para toda la vida
 - Cuidado con la moraleja: supervivencia, suerte y contar la historia después de saber el final
 
 **Laboratorios**
@@ -2054,9 +2054,9 @@ Para Adela, la pregunta es qué le pasó a los segundos locales de cafeterías p
 - **Se combina con:** pensamiento bayesiano, regresión a la media, sesgo de supervivencia, estimación de Fermi.
 - **En El Cafeto:** de cada 100 segundos locales de cafeterías pequeñas, 25 cierran antes de tres años; Adela parte de ahí, no de su entusiasmo.
 
-¿Cómo es un dato público de verdad? La Oficina de Estadísticas Laborales de Estados Unidos (BLS, *Bureau of Labor Statistics*) publica, en las tablas de la *Business Employment Dynamics*, entre otras cifras, qué proporción de los establecimientos privados nuevos sigue abierta con el tiempo. De los que abrieron en 2016, **80 de cada 100 seguían abiertos al año, 69 a los dos años, 51 a los cinco y, en las cohortes que ya cumplieron diez años, unos 34**. Las cohortes de 1994 a 2016 se mueven poco alrededor de esos valores. Ten cuidado con lo que mide: cuenta *establecimientos* (un local, una planta, una sucursal) de todos los sectores de la economía de un país, no cafeterías ni empresas; que un establecimiento cierre no siempre significa que la empresa quebró. Pero deja una enseñanza: nuestra tasa base inventada es **más optimista** que la realidad de conjunto. Si Adela usara el dato público, partiría de unas probabilidades peores. La mirada desde afuera no siempre da buenas noticias.
+¿Cómo es un dato público de verdad? La Oficina de Estadísticas Laborales de Estados Unidos (BLS, *Bureau of Labor Statistics*) publica, en las tablas de la *Business Employment Dynamics*, entre otras cifras, qué proporción de los establecimientos privados nuevos sigue abierta con el tiempo. De los que abrieron en 2016, **80 de cada 100 seguían abiertos al año, 69 a los dos años, 51 a los cinco y 34 a los diez** (marzo de 2026). Las cohortes que abrieron entre 2010 y 2015 llegaron a los diez años con cifras casi iguales, entre 34 y 35 de cada 100. Ten cuidado con lo que mide: cuenta *establecimientos* (un local, una planta, una sucursal) de todos los sectores de la economía de un país, no cafeterías ni empresas; que un establecimiento cierre no siempre significa que la empresa quebró. Pero deja una enseñanza: nuestra tasa base inventada es **más optimista** que la realidad de conjunto. Si Adela usara el dato público, partiría de unas probabilidades peores. La mirada desde afuera no siempre da buenas noticias.
 
-Estas cifras salen de las tablas de supervivencia de la *Business Employment Dynamics* de la BLS; no las enlazamos porque el servidor de esa oficina rechaza las consultas automáticas. La fuente abierta que sí se puede consultar es la *Business Dynamics Statistics* del Censo de EE. UU. (en «Para saber más»).
+Estas cifras salen de las tablas de supervivencia de la *Business Employment Dynamics* de la BLS; las comprobamos en la tabla 7 de esa serie, para el total del sector privado, pero no la enlazamos porque el servidor de esa oficina rechaza las consultas automáticas; en su sitio se encuentra buscando «BDM establishment age and survival». La fuente abierta que sí se puede consultar es la *Business Dynamics Statistics* del Censo de EE. UU. (en «Para saber más»).
 
 ### Práctica (en el navegador): La tasa base de lo que planeas
 
@@ -5255,7 +5255,7 @@ El otro caso lo da Munger, en la carta de 2014. Escribe que, mientras los errore
 
 ¿Por qué importa esto fuera de la bolsa? Porque casi todo lo que decidimos se evalúa por lo que se hizo. El empleado que propone un proyecto y fracasa deja un registro; el que no propone nada y deja pasar una buena oportunidad, no. En **El Cafeto** pasa igual: si **Adela** no abre el segundo local y a los dos años La Molienda tiene la torre entera, nadie se lo reprochará, y tampoco quedará registrado cuánto dejó de ganar. Por eso el diario de decisiones del [capítulo 19](https://aaramirez.github.io/modelos-mentales/19-tu-enrejado-con-tecnologia.html) incluye una columna para los **«no»**: lo que rechazaste, con la fecha para volver a mirar.
 
-## Esperar casi siempre y actuar fuerte pocas veces
+## Una tarjeta con veinte perforaciones para toda la vida
 
 Antes de la explicación, una pregunta para practicar. Imagina que durante toda tu vida solo pudieras tomar un número limitado de decisiones grandes. ¿Qué harías con cada oportunidad que llega?
 

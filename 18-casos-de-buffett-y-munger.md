@@ -124,7 +124,7 @@ El otro caso lo da Munger, en la carta de 2014. Escribe que, mientras los errore
 
 ¿Por qué importa esto fuera de la bolsa? Porque casi todo lo que decidimos se evalúa por lo que se hizo. El empleado que propone un proyecto y fracasa deja un registro; el que no propone nada y deja pasar una buena oportunidad, no. En **El Cafeto** pasa igual: si **Adela** no abre el segundo local y a los dos años La Molienda tiene la torre entera, nadie se lo reprochará, y tampoco quedará registrado cuánto dejó de ganar. Por eso el diario de decisiones del [capítulo 19](https://aaramirez.github.io/modelos-mentales/19-tu-enrejado-con-tecnologia.html) incluye una columna para los **«no»**: lo que rechazaste, con la fecha para volver a mirar.
 
-## Esperar casi siempre y actuar fuerte pocas veces
+## Una tarjeta con veinte perforaciones para toda la vida
 
 Antes de la explicación, una pregunta para practicar. Imagina que durante toda tu vida solo pudieras tomar un número limitado de decisiones grandes. ¿Qué harías con cada oportunidad que llega?
 

@@ -445,7 +445,7 @@ Decisiones públicas de Berkshire Hathaway leídas con los modelos del curso, in
 - Coca-Cola contada desde cero: el ejercicio mental de Munger de 1996
 - Dexter Shoe, 1993: el foso que no existía y el costo de pagar con acciones
 - Los errores que no se ven: las oportunidades que dejaron pasar
-- Esperar casi siempre y actuar fuerte pocas veces
+- Una tarjeta con veinte perforaciones para toda la vida
 - Cuidado con la moraleja: supervivencia, suerte y contar la historia después de saber el final
 
 **Laboratorios**
