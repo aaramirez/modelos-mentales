@@ -9,3 +9,40 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/modelos-mentales/temario.md)
+
+## Parte 1 · El enrejado
+
+- [01. Qué es un modelo mental](https://aaramirez.github.io/modelos-mentales/01-que-es-un-modelo-mental.md)
+- [02. Munger y el enrejado](https://aaramirez.github.io/modelos-mentales/02-munger-y-el-enrejado.md)
+
+## Parte 2 · Pensar con claridad
+
+- [03. Círculo de competencia](https://aaramirez.github.io/modelos-mentales/03-circulo-de-competencia.md)
+- [04. Primeros principios y navajas](https://aaramirez.github.io/modelos-mentales/04-primeros-principios-y-navajas.md)
+- [05. Pensar al revés](https://aaramirez.github.io/modelos-mentales/05-inversion.md)
+
+## Parte 3 · Pensar con números
+
+- [06. Magnitudes e interés compuesto](https://aaramirez.github.io/modelos-mentales/06-magnitudes-e-interes-compuesto.md)
+- [07. Probabilidad para decidir](https://aaramirez.github.io/modelos-mentales/07-probabilidad-para-decidir.md)
+- [08. Pronosticar y calibrarse](https://aaramirez.github.io/modelos-mentales/08-pronosticar-y-calibrarse.md)
+- [09. Riesgo y margen de seguridad](https://aaramirez.github.io/modelos-mentales/09-riesgo-y-margen-de-seguridad.md)
+
+## Parte 4 · Ideas de la naturaleza
+
+- [10. Física y química](https://aaramirez.github.io/modelos-mentales/10-fisica-y-quimica.md)
+- [11. Biología y evolución](https://aaramirez.github.io/modelos-mentales/11-biologia-y-evolucion.md)
+- [12. Sistemas y segundo orden](https://aaramirez.github.io/modelos-mentales/12-sistemas-y-segundo-orden.md)
+
+## Parte 5 · Personas, incentivos y mercados
+
+- [13. Psicología del mal juicio](https://aaramirez.github.io/modelos-mentales/13-psicologia-del-mal-juicio.md)
+- [14. Incentivos y lollapalooza](https://aaramirez.github.io/modelos-mentales/14-incentivos-y-lollapalooza.md)
+- [15. Ideas de economía](https://aaramirez.github.io/modelos-mentales/15-ideas-de-economia.md)
+- [16. Fosos, juegos y competencia](https://aaramirez.github.io/modelos-mentales/16-fosos-juegos-y-competencia.md)
+
+## Parte 6 · Usar el enrejado
+
+- [17. Elegir y combinar](https://aaramirez.github.io/modelos-mentales/17-elegir-y-combinar.md)
+- [18. Casos de Buffett y Munger](https://aaramirez.github.io/modelos-mentales/18-casos-de-buffett-y-munger.md)
+- [19. Tu enrejado, con tecnología](https://aaramirez.github.io/modelos-mentales/19-tu-enrejado-con-tecnologia.md)

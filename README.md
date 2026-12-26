@@ -4,7 +4,7 @@ Las grandes ideas de muchas disciplinas que ayudan a pensar y decidir mejor, seg
 
 **Ver en línea:** https://aaramirez.github.io/modelos-mentales/
 
-Este repositorio solo tiene el sitio generado. El curso está en preparación: la tabla de contenido ya está publicada.
+Este repositorio solo tiene el sitio generado. Curso completo: 19 capítulos con laboratorios interactivos, diagramas y prácticas, con una misma decisión que recorre el curso (abrir o no el segundo local de una cafetería), unos 70 modelos con su ficha, un diario de decisiones y un asistente para elegir modelos.
 
 | # | Capítulo |
 |---|---|
